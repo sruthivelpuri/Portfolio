@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sruthi Velpuri | Portfolio</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * { font-family: 'Poppins', sans-serif; }
+    body { scroll-behavior: smooth; }
+    .navbar {
+      background: #0d1b2a;
+      transition: all 0.3s ease;
+    }
+    .navbar a {
+      color: #fff !important;
+      font-size: 1.2rem;
+      margin: 0 12px;
+      transition: all 0.3s ease;
+    }
+    .navbar a:hover { color: #17a2b8 !important; }
+    .navbar a.active {
+      color: #17a2b8 !important;
+      font-weight: 600;
+      border-bottom: 2px solid #17a2b8;
+    }
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0d1b2a, #1b263b);
+      color: white;
+      padding: 60px 0;
+      display: flex;
+      align-items: center;
+    }
+    .hero img {
+      animation: fadeIn 2s ease-in-out;
+      border: 5px solid #17a2b8;
+    }
+    .hero h1 { font-size: 3rem; animation: fadeInDown 1.5s; }
+    .cursor {
+      display: inline-block;
+      animation: blink 0.8s infinite;
+      color: #17a2b8;
+      font-weight: bold;
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: scale(0.8);}
+      to {opacity: 1; transform: scale(1);}
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 600;
+    }
+    .skills .progress { height: 20px; margin-bottom: 15px; }
+    .projects .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .projects .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    footer {
+      background: #0d1b2a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .social-icons a {
+      margin-right: 15px;
+      font-size: 1.8rem;
+      transition: 0.3s;
+    }
+    .social-icons a:hover { color: #17a2b8 !important; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left side: Image -->
+        <div class="col-md-5 text-center mb-4 mb-md-0">
+          <img src="sruthi.png" 
+               alt="Sruthi Velpuri" 
+               class="rounded-circle shadow img-fluid" 
+               width="350" height="350">
+        </div>
+
+        <!-- Right side: Text -->
+        <div class="col-md-7 text-center text-md-start">
+          <h1 class="mb-2">Hi, I'm <span class="text-info">Sruthi Velpuri</span></h1>
+          <h3>I am a <span id="typed-text"></span><span class="cursor">|</span></h3>
+          
+          <p class="mt-3">
+            A passionate web developer who loves building interactive, modern, and user-friendly websites.  
+            Skilled in front-end technologies, problem-solving, and creative design.  
+            Always eager to learn new things and take on challenging projects.
+          </p>
+          
+          <!-- Resume Button -->
+          <a href="Resume1.png" class="btn btn-info mt-2 px-4 py-2">View Resume</a>
+
+          <!-- Social Media Icons -->
+          <div class="social-icons mt-4">
+            <a href="https://www.linkedin.com/in/sruthi-velpuri-529ab42a3/" class="text-light"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.instagram.com/sruthi_2504/" class="text-light"><i class="bi bi-instagram"></i></a>
+            <a href="https://github.com/sruthivelpuri" class="text-light"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+
+  <!-- About Section -->
+<section id="about" class="py-5" style="background:#0d1b2a;">
+  <div class="container">
+
+    <!-- Row 1 (Content Left, Image Right) -->
+    <div class="row align-items-center mb-5">
+      <!-- Left Side (Content) -->
+      <div class="col-lg-6 d-flex align-items-center">
+        <div style="width:100%;">
+          <h2 style="color:#fff; font-weight:700; margin-bottom:20px;">About Me</h2>
+          <p style="color:#fff; font-size:1.1rem; line-height:1.8; margin:0;">
+            I am enthusiastic about continuous learning and growth, both personally and professionally.  
+            A passionate <strong>Full Stack Developer</strong> with expertise in 
+            <strong>C Programming, DSA, DBMS, SQL, Python, Java, HTML & CSS, Machine Learning, and AWS</strong>.  
+            My focus is on developing scalable solutions while keeping user experience at the core of my work.
+          </p>
+        </div>
+      </div>
+      <!-- Right Side (Image) -->
+      <div class="col-lg-6 text-center d-flex align-items-center">
+        <img src="code.png" alt="Full Stack" 
+             style="max-width:90%; height:auto; border-radius:25px; 
+                    box-shadow:0 0 15px rgba(0,0,0,0.3);">
+      </div>
+    </div>
+
+    <!-- Row 2 (Image Left, Content Right) -->
+    <div class="row align-items-center">
+      <!-- Left Side (Image) -->
+      <div class="col-lg-6 text-center d-flex align-items-center justify-content-center">
+        <img src="react.png" alt="About Me" 
+             style="max-width:85%; height:auto; border-radius:150px; 
+                    box-shadow:0 0 15px rgba(0,0,0,0.3);">
+      </div>
+      <!-- Right Side (Content) -->
+      <div class="col-lg-6 d-flex align-items-center">
+        <div style="width:100%;">
+          <!-- <h2 style="color:#0d1b2a; font-weight:700; margin-bottom:20px;">More About Me</h2> -->
+          <p style="color:#fff; font-size:1.1rem; line-height:1.8; margin:0;">
+            With a strong foundation in <strong>HTML, CSS, JavaScript, and Bootstrap</strong>,  
+            I focus on creating clean, responsive, and accessible web applications.  
+            My goal is to continuously grow as a developer while contributing to meaningful projects.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- Queue Section -->
+<section id="Education" class="py-5" style="background:#0d1b2a;">
+  <div class="container">
+    <h2 class="text-center mb-4" style="font-weight:600; color:#fff;">Education</h2>
+    
+    <!-- Box 1 -->
+    <div class="card text-center p-5 mb-4"
+         style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+         onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+         onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+      <h2 style="color:#fff; margin:0;">Secondary Education</h2><br/>
+      <h5 style="color:#fff; margin:0;">Ravindra Bharathi School | 2021</h5>
+
+    </div>
+
+    <!-- Box 2 -->
+    <div class="card text-center p-5 mb-4"
+         style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+         onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+         onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+      <h2 style="color:#fff; margin:0;">Higher Education</h2><br/>
+      <h5 style="color:#fff; margin:0;">Aditya Junior College | 2023</h5>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="card text-center p-5"
+         style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+         onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+         onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+      <h2 style="color:#fff; margin:0;">Bachelor Of Technology(B.Tech)</h2><br/>
+      <h5 style="color:#fff; margin:0;">Aditya College Of Engineering & Technology | 2027</h5>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- Skills Section -->
+<section id="skills" class="py-5" style="background:#0d1b2a;">
+  <div class="container">
+    <h2 class="text-center mb-4" style="font-weight:600; color:#fff;">My Skills</h2>
+    <div class="row g-4">
+
+      <!-- Skill Item -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-solid fa-code fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">C Programming</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100" style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-solid fa-database fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">DSA</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100" style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-solid fa-server fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">DBMS</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100" style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-solid fa-table fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">SQL</h5>
+        </div>
+      </div>
+
+      <!-- Continue the same for Python, Java, HTML & CSS, JS, Web Dev, ML, AI, AWS -->
+      <!-- Example -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-brands fa-python fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">Python</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class= "fa-brands fa-java fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">Java</h5>
+        </div>
+      </div>
+
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-brands fa-html5 fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">HTML&CSS</h5>
+        </div>
+      </div>
+
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-brands fa-js fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">JavaScript</h5>
+        </div>
+      </div>
+
+
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-brands fa-bootstrap fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">Bootstrap</h5>
+        </div>
+      </div> 
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-brands fa-react fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">React</h5>
+        </div>
+      </div> 
+
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-solid fa-brain fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">Artifical Intelligence</h5>
+        </div>
+      </div>
+
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <i class="fa-solid fa-robot fa-2x" style="color:#17a2b8; margin-bottom:10px;"></i>
+          <h5 style="margin:0;color:#fff;">Machine Learning</h5>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+      
+
+  <!-- Projects Section -->
+<section id="projects" class="py-5" style="background:#0d1b2a;">
+  <div class="container">
+
+    <!-- Centered Heading -->
+    <div class="row mb-4">
+      <div class="col-12 text-center">
+        <h2 style="color:#fff; font-weight:700; font-size:2.2rem; margin-bottom:10px;">
+          My Projects
+        </h2>
+        <hr style="width:80px; height:3px; background:#17a2b8; border:none; margin:0 auto;">
+      </div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="row g-4" style="display: flex; justify-content: center; align-items: center;">
+
+      <!-- Project Item -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <h5 style="color:#17a2b8; font-weight:600;">Schedule Track And Pay With <br/>EASE</h5>
+          <p style="color:#fff; font-size:0.95rem;">To make payments easier and to save time we build this project. In this project we can book our slot to pay the fee. 
+            we can track the line(like how many members are there in the queue.)</p>
+          <a href="https://sruthivelpuri.github.io/Schedule-Track-and-Pay-with-Ease/" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <!-- Project Item -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card text-center p-5 h-100"
+             style="border:1px solid #17a2b8; border-radius:12px; background:#0d1b2a;
+                    box-shadow:0 0 8px rgba(23,162,184,0.4); transition:all 0.3s ease;"
+             onmouseover="this.style.boxShadow='0 0 15px rgba(23,162,184,0.9)'; this.style.transform='translateY(-5px)';"
+             onmouseout="this.style.boxShadow='0 0 8px rgba(23,162,184,0.4)'; this.style.transform='none';">
+          <h5 style="color:#17a2b8; font-weight:600;">FlashMaster</h5>
+          <p style="color:#fff; font-size:0.95rem;">It is completely build for Revision purpose. In this we will have some cards for Revision. 
+            we had test mode in this. we can create our own topics. we can schedule our tasks of the day/week/month with To-Do list.</p>
+          <a href=" https://sruthivelpuri.github.io/Flash-Master/" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Certificates Section -->
+<section id="certificates" class="py-5" style="background:#0d1b2a;">
+  <div class="container">
+    <h2 class="text-center mb-4" style="font-weight:600; color:#fff;">My Certificates</h2>
+    <div class="row g-4">
+
+      <!-- Certificate Item -->
+      <div class="col-md-4 col-sm-6">
+        <div style="border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="C.png" alt="CLA (C Programming)" style="width:100%; border-radius:8px; margin-bottom:10px;">--> 
+          <h5 style="color:#fff;"> CLA (C Programming)</h5>
+          <a href="C.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 col-sm-6">
+        <div style=" border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="infosys.png" alt="Python (Spring Board)" style="width:100%; border-radius:8px; margin-bottom:10px;"> -->
+          <h5 style="color:#fff;">Python (Spring Board)</h5>
+          <a href="infosys.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div style=" border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <h5 style="color:#fff;">Java Foundation (Oracle)</h5>
+          <a href="java1.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div style="border:1px solid #17a2b8; background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="cloud.png" alt="AWS Cloud Foundation" style="width:100%; border-radius:8px; margin-bottom:10px;"> -->
+          <h5 style="color:#fff;">AWS Cloud Foundation</h5>
+          <a href="cloud.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div style="border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="ML.png" alt="AWS Machine Learning Foundation" style="width:100%; border-radius:8px; margin-bottom:10px;"> -->
+          <h5 style="color:#fff;">AWS Machine Learning Foundation</h5>
+          <a href="ML.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div style="border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="html.png" alt="HTML (Cisco)" style="width:100%; border-radius:8px; margin-bottom:10px;"> -->
+          <h5 style="color:#fff;">HTML (Cisco)</h5>
+          <a href="html.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div style="border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="css.png" alt="CSS (Cisco)" style="width:100%; border-radius:8px; margin-bottom:10px;"> -->
+          <h5 style="color:#fff;">CSS (Cisco)</h5>
+          <a href="css.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div style="border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="js.png" alt="JavaScript (Cisco)" style="width:100%; border-radius:8px; margin-bottom:10px;"> -->
+          <h5 style="color:#fff;">JavaScript (Cisco)</h5>
+          <a href="js.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div style="border:1px solid #17a2b8;background:#0d1b2a; padding:25px; border-radius:12px; 
+          box-shadow:0 6px 12px rgba(0,0,0,0.1); text-align:center; 
+          transition:all 0.3s ease; cursor:pointer;"
+          onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 20px rgba(23,162,184,0.4)';" 
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.1)';">
+          <!-- <img src="SQL.png" alt="SQL Basic (HackerRank)" style="width:100%; border-radius:8px; margin-bottom:10px;"> -->
+          <h5 style="color:#fff;">SQL Basic (HackerRank)</h5>
+          <a href="SQL.png" style="display:inline-block; padding:8px 20px; border-radius:8px; 
+                             background:#17a2b8; color:#fff; text-decoration:none; 
+                             transition:0.3s;">View</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+  <section id="contact" class="py-5" style="background:#0d1b2a; color:#fff; min-height:100vh;">
+    <div class="container">
+      <h2 class="section-title text-center" style="color:#fff;">Contact Me</h2>
+      <form class="w-50 mx-auto">
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Your Name" required 
+                 style="padding:12px; border-radius:8px; border:none;"><br/>
+        </div>
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Your Email" required 
+                 style="padding:12px; border-radius:8px; border:none;"><br/>
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" rows="4" placeholder="Your Message" required 
+                    style="padding:12px; border-radius:8px; border:none;"></textarea><br/>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn btn-info px-4 py-2">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sruthi Velpuri | All Rights Reserved</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Typing Animation + Active Nav Highlight -->
+  <script>
+    // Typing animation text
+    const roles = ["Full Stack Developer", "Code Enthusiast" , "Programmer"];
+    let i = 0, j = 0;
+    let currentRole = "";
+    let isDeleting = false;
+
+    function typeEffect() {
+      currentRole = roles[i];
+      let displayText = currentRole.substring(0, j);
+      document.getElementById("typed-text").textContent = displayText;
+
+      if (!isDeleting && j < currentRole.length) {
+        j++;
+        setTimeout(typeEffect, 150);
+      } else if (isDeleting && j > 0) {
+        j--;
+        setTimeout(typeEffect, 100);
+      } else {
+        if (!isDeleting) {
+          isDeleting = true;
+          setTimeout(typeEffect, 1000);
+        } else {
+          isDeleting = false;
+          i = (i + 1) % roles.length;
+          setTimeout(typeEffect, 200);
+        }
+      }
+    }
+    typeEffect();
+
+    // Highlight active nav link on scroll
+    document.addEventListener("scroll", () => {
+      let scrollPos = window.scrollY + 100;
+      document.querySelectorAll("section").forEach(section => {
+        if (
+          scrollPos >= section.offsetTop &&
+          scrollPos < section.offsetTop + section.offsetHeight
+        ) {
+          document.querySelectorAll(".navbar a").forEach(a => {
+            a.classList.remove("active");
+            if (a.getAttribute("href") === `#${section.id}`) {
+              a.classList.add("active");
+            }
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
